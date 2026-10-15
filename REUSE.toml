@@ -3,9 +3,10 @@ version = 1
 [[annotations]]
 path = [
     "*",
-    ".gitignore",    "doc/**",
+    ".gitignore",
+    "doc/**",
     "src/**",
     ".editorconfig"
 ]
 SPDX-FileCopyrightText = "2026 TSUKUMO Akito <tsukumoakito99@duck.com>"
-SPDX-License-Identifier = "MIT 0BSD"
+SPDX-License-Identifier = "MIT OR 0BSD"
