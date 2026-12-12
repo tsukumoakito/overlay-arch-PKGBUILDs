@@ -9,4 +9,4 @@ path = [
     ".editorconfig"
 ]
 SPDX-FileCopyrightText = "2026 TSUKUMO Akito <tsukumoakito99@duck.com>"
-SPDX-License-Identifier = "MIT OR 0BSD OR GPL-2.0-or-later"
+SPDX-License-Identifier = "MIT OR 0BSD OR GPL-2.0-or-later OR LGPL-2.1-or-later"
